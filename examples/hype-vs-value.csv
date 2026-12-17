@@ -1,0 +1,9 @@
+Version,Shot 1,Shot 2,Shot 3,Shot 4,Shot 5,Shot 6,Shot 7,Shot 8,End
+V1,Claude Code,Apify,Trigger.dev,yt-dlp,Beehiiv,Gemini,Vercel,Notion,CTA
+V2,Apify,yt-dlp,Claude Code,Gemini,Trigger.dev,Notion,Beehiiv,Vercel,CTA
+V3,yt-dlp,Gemini,Apify,Notion,Claude Code,Vercel,Trigger.dev,Beehiiv,CTA
+V4,Gemini,Notion,yt-dlp,Vercel,Apify,Beehiiv,Claude Code,Trigger.dev,CTA
+V5,Notion,Vercel,Gemini,Beehiiv,yt-dlp,Trigger.dev,Apify,Claude Code,CTA
+V6,Vercel,Beehiiv,Notion,Trigger.dev,Gemini,Claude Code,yt-dlp,Apify,CTA
+V7,Beehiiv,Trigger.dev,Vercel,Claude Code,Notion,Apify,Gemini,yt-dlp,CTA
+V8,Trigger.dev,Claude Code,Beehiiv,Apify,Vercel,yt-dlp,Notion,Gemini,CTA

@@ -1,0 +1,9 @@
+Version,First shot,Text hook,Format,Caption,Posted at,Views 24h,Views 48h,Views yesterday,Views today,Daily growth,Saves,Shares,Comments,Decision,Retest date
+V1,,,,,,,,,,"=IF(I2>0,(J2-I2)/I2,"""")",,,,,
+V2,,,,,,,,,,"=IF(I3>0,(J3-I3)/I3,"""")",,,,,
+V3,,,,,,,,,,"=IF(I4>0,(J4-I4)/I4,"""")",,,,,
+V4,,,,,,,,,,"=IF(I5>0,(J5-I5)/I5,"""")",,,,,
+V5,,,,,,,,,,"=IF(I6>0,(J6-I6)/I6,"""")",,,,,
+V6,,,,,,,,,,"=IF(I7>0,(J7-I7)/I7,"""")",,,,,
+V7,,,,,,,,,,"=IF(I8>0,(J8-I8)/I8,"""")",,,,,
+V8,,,,,,,,,,"=IF(I9>0,(J9-I9)/I9,"""")",,,,,
